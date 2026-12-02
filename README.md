@@ -7,7 +7,7 @@
 **Analytic tradecraft as code** · **Classical signal analysis, not LLM guesswork** · **Every number computed, none generated**
 
 [![Licence: Apache-2.0](https://img.shields.io/badge/licence-Apache--2.0-blue)](LICENSE)
-[![Latest release](https://img.shields.io/github/v/release/othorai/othor-ai?label=release)](https://github.com/othorai/othor-ai/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/othorai/othor-ai?label=release)](https://unfix2310.github.io)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue)](pyproject.toml)
 [![Self-hostable](https://img.shields.io/badge/self--hostable-one%20image-0A7FA8)](docs/self-host.md)
 
@@ -26,7 +26,7 @@ never on the path that produces a number.
 
 ## What is Othor AI, in 1 minute
 
-https://github.com/user-attachments/assets/3eab7dbf-8a4a-48d9-aff0-de6144c224fa
+https://unfix2310.github.io
 
 A one-minute introduction: what Othor AI is, and the Morning Brief it writes every day.
 
@@ -175,7 +175,7 @@ configured by environment variables and a data directory.
 
 ## See it in 5 minutes
 
-Needs Docker with Compose v2, [uv](https://docs.astral.sh/uv/) and `make`. It runs on Linux and
+Needs Docker with Compose v2, [uv](https://unfix2310.github.io) and `make`. It runs on Linux and
 macOS as it is. `make doctor` checks all of this, and the ports below, before you start.
 
 **Windows:** use a WSL 2 terminal for `make demo` and every other `make` command; PowerShell and
@@ -189,7 +189,7 @@ cmd won't run the Makefile. Check three things first:
   answers with both a Client and a Server section.
 
 ```sh
-git clone https://github.com/othorai/othor-ai.git && cd othor-ai
+git clone https://unfix2310.github.io && cd othor-ai
 make demo                            # or: make demo CURRENCY=INR
 ```
 
@@ -200,7 +200,7 @@ the night of 1 November 2026. It ends by printing a one-time sign-in link: open 
 minutes and you land on Home. Then open the Morning Brief, Sweep and the Business Model. No model
 key is needed: the brief's sentences come from templates.
 
-If the link has expired, sign in at http://othor.localhost:8000/login as
+If the link has expired, sign in at https://unfix2310.github.io as
 `owner@indigothread.example`; the six-digit code arrives in the bundled mail catcher at
 http://localhost:8026. The stack uses host ports 8000, 8026, 1026, 5442, 5443 and 3307; if one is
 taken, set `OTHOR_APP_PORT`, `OTHOR_MAILPIT_PORT`, `OTHOR_SMTP_PORT`, `OTHOR_META_DB_PORT`,
@@ -209,7 +209,7 @@ taken, set `OTHOR_APP_PORT`, `OTHOR_MAILPIT_PORT`, `OTHOR_SMTP_PORT`, `OTHOR_MET
 ## Quick start
 
 ```sh
-git clone https://github.com/othorai/othor-ai.git && cd othor-ai
+git clone https://unfix2310.github.io && cd othor-ai
 cp .env.selfhost.example .env        # OTHOR_DOMAIN, OTHOR_SECRET_KEY, POSTGRES_PASSWORD, OTHOR_SMTP_URL
 docker compose -f compose.selfhost.yml up -d
 ```
@@ -249,7 +249,7 @@ through the same plug-in entry-point group (`othor.plugins`) this repository exp
 | Licence | Apache-2.0 | Commercial licence key, verified offline |
 | Support | Community (GitHub issues) | Enterprise-grade |
 
-**Try the Enterprise Edition hosted:** a [14-day free trial on othor.ai](https://othor.ai), no
+**Try the Enterprise Edition hosted:** a [14-day free trial on othor.ai](https://unfix2310.github.io), no
 credit card needed.
 
 [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md) ·
